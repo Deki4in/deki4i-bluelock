@@ -1,12 +1,15 @@
 {
-    "name": "Deki4i Blue Lock Rivals",
-    "short_name": "BlueLock",
-    "description": "Blue Lock Rivals community website with characters, news, guides and videos.",
-    "start_url": "./",
-    "display": "standalone",
-    "background_color": "#0b0f1a",
-    "theme_color": "#2563eb",
-    "orientation": "portrait-primary",
-    "lang": "en",
-    "icons": []
+"name":"Deki4i Blue Lock Rivals",
+"short_name":"Deki4i",
+"start_url":"/",
+"display":"standalone",
+"background_color":"#0f172a",
+"theme_color":"#2563eb",
+"icons":[
+{
+"src":"assets/images/favicon.png",
+"sizes":"192x192",
+"type":"image/png"
+}
+]
 }
