@@ -1,0 +1,56 @@
+/* ===================================
+   Global Variables
+=================================== */
+
+:root{
+
+    /* Brand */
+
+    --primary:#3EA6FF;
+    --primary-dark:#1D84E2;
+    --primary-light:#73C2FF;
+
+    /* Background */
+
+    --bg:#0D1117;
+    --bg-secondary:#101624;
+    --surface:#141A29;
+    --surface-light:#1A2335;
+
+    /* Text */
+
+    --text:#FFFFFF;
+    --text-secondary:#A8B3CF;
+    --text-muted:#7E8BA5;
+
+    /* Borders */
+
+    --border:rgba(255,255,255,.08);
+    --border-hover:rgba(62,166,255,.35);
+
+    /* Shadows */
+
+    --shadow-small:
+        0 8px 18px rgba(0,0,0,.18);
+
+    --shadow-medium:
+        0 18px 40px rgba(0,0,0,.30);
+
+    --shadow-large:
+        0 30px 70px rgba(0,0,0,.42);
+
+    /* Radius */
+
+    --radius-small:12px;
+    --radius:18px;
+    --radius-large:24px;
+
+    /* Animation */
+
+    --transition-fast:.2s ease;
+
+    --transition:.3s ease;
+
+    --transition-slow:.45s ease;
+
+}

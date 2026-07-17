@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://deki4i-bluelock.pages.dev/sitemap.xml
